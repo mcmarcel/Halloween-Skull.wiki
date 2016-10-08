@@ -18,3 +18,8 @@ There's a (homemade) cable between the tombstone and the skull.
 
 The original version had the main board and On/Off switch in the tomb, the cable was used to extend the LEDs (eyes) and Servo (arms).
 With all the additional functions, the current plan is to re-think the main board location and extend only the tomb (the detector).
+
+DB9 cabling
+
+| *Board* | *DB9 Cable* | *Ping* |
+ 
