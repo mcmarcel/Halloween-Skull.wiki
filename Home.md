@@ -1,3 +1,5 @@
+
+***
 The Powerlounge's Halloween Skull project
 
 ##Elements
@@ -21,5 +23,10 @@ With all the additional functions, the current plan is to re-think the main boar
 
 DB9 cabling
 
-| *Board* | *DB9 Cable* | *Ping* |
+Board | DB9 Cable | Ping 
+----- | --------- | ----
++5V | 3 | +5V  
+GND | 4 | GND
+2 | 7 | PING
+3 | 9 | ECHO
  
