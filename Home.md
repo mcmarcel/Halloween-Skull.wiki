@@ -1,6 +1,6 @@
 The Powerlounge's Halloween Skull project
 
-#Elements
+##Elements
 The project is based on simple elements: 
 
 * Arduino Uno
@@ -8,6 +8,13 @@ The project is based on simple elements:
 * 2 LEDs for the blinking eyes
 * 2016 novelty: Audio Shield PKA02
 * Ultrasound sensor for proximity detection.
+* maybe: a SIM card and SMS receiving system to trigger on command...
+* maybe: servo2 for the mouth...
 
 The main idea: a tombstone has the proximity detector, and a not far is a skull mounted on a bar which reacts to people coming...
 There's a (homemade) cable between the tombstone and the skull.
+
+##Connectivity
+
+The original version had the main board and On/Off switch in the tomb, the cable was used to extend the LEDs (eyes) and Servo (arms).
+With all the additional functions, the current plan is to re-think the main board location and extend only the tomb (the detector).
