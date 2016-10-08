@@ -25,8 +25,8 @@ DB9 cabling
 
 Board | DB9 Cable | Ping 
 ----- | --------- | ----
-+5V | 3 | +5V  
++5V | 9 | +5V  
 GND | 4 | GND
 2 | 7 | PING
-3 | 9 | ECHO
+3 |  3 | ECHO
  
