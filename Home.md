@@ -30,3 +30,22 @@ GND | O13 | 4 | GND
 2 | O14 | 7 | PING
 3 |  O11 | 3 | ECHO
  
+Box PCB Cabling
+
++5V | K15 
+
+3-pin (servo1)
+N1
+M1
+L1
+
+3-pin (servo2)
+N5
+M5
+L5
+
+4-pin (head LEDs)
+A2
+A3
+A4
+A5
