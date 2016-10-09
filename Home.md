@@ -32,20 +32,32 @@ GND | O13 | 4 | GND
  
 Box PCB Cabling
 
+Arduino Board | Box PCB
+------------- | -------
 +5V | K15 
+GND | K10
 
-3-pin (servo1)
-N1
-M1
-L1
+3-pin (servo1 - Arms)
 
-3-pin (servo2)
-N5
-M5
-L5
+Arduino Board | Box PCB | Servo
+------------- | ------- | -----
+| N1 | Yellow (CMD)
+| M1 | Red (VCC)
+| L1 | Brown (GND)
+
+3-pin (servo2 - Mouth)
+
+Arduino Board | Box PCB | Servo
+------------- | ------- | -----
+| N5 | Yellow (CMD)
+| M5 | Red (VCC)
+| L5 | Brown (GND)
 
 4-pin (head LEDs)
-A2
-A3
-A4
-A5
+
+Arduino Board | Box PCB | Eyes
+------------- | ------- | ----
+F2 | Left Eye
+F3 | Right Eye
+F4 | GND
+F5 | GND
