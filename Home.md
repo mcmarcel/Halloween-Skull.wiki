@@ -41,23 +41,23 @@ GND | K10
 
 Arduino Board | Box PCB | Servo
 ------------- | ------- | -----
-| N1 | Yellow (CMD)
-| M1 | Red (VCC)
-| L1 | Brown (GND)
+ .. | N1 | Yellow (CMD)
+.. | M1 | Red (VCC)
+.. | L1 | Brown (GND)
 
 3-pin (servo2 - Mouth)
 
 Arduino Board | Box PCB | Servo
 ------------- | ------- | -----
-| N5 | Yellow (CMD)
-| M5 | Red (VCC)
-| L5 | Brown (GND)
+.. | N5 | Yellow (CMD)
+.. | M5 | Red (VCC)
+.. | L5 | Brown (GND)
 
 4-pin (head LEDs)
 
 Arduino Board | Box PCB | Eyes
 ------------- | ------- | ----
-F2 | Left Eye
-F3 | Right Eye
-F4 | GND
-F5 | GND
+.. | F2 | Left Eye
+.. | F3 | Right Eye
+.. | F4 | GND
+.. | F5 | GND
