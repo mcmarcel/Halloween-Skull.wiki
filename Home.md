@@ -41,7 +41,7 @@ GND | K10
 
 Arduino Board | Box PCB | Servo
 ------------- | ------- | -----
- .. | N1 | Yellow (CMD)
+ 14 (A0) | N1 | Yellow (CMD)
 .. | M1 | Red (VCC)
 .. | L1 | Brown (GND)
 
@@ -49,7 +49,7 @@ Arduino Board | Box PCB | Servo
 
 Arduino Board | Box PCB | Servo
 ------------- | ------- | -----
-.. | N5 | Yellow (CMD)
+15 (A1) | N5 | Yellow (CMD)
 .. | M5 | Red (VCC)
 .. | L5 | Brown (GND)
 
@@ -57,7 +57,7 @@ Arduino Board | Box PCB | Servo
 
 Arduino Board | Box PCB | Eyes
 ------------- | ------- | ----
-.. | F2 | Left Eye
-.. | F3 | Right Eye
+4 | F2 | Left Eye
+5 | F3 | Right Eye
 .. | F4 | GND
 .. | F5 | GND
